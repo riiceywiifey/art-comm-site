@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Raisah's Art Commissions</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;family=Nunito:wght@400;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-wrap">
+      <header class="site-badge" aria-label="site logo">
+        <svg class="logo-svg" width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#6b46c1" />
+              <stop offset="100%" stop-color="#f0abfc" />
+            </linearGradient>
+          </defs>
+          <circle cx="24" cy="24" r="22" fill="#fff" opacity="0.9" />
+          <path fill="url(#lg)" d="M24 6l2.6 8.8L36 18l-9.4 2.6L24 30l-2.6-8.8L12 18l9.4-2.6z" />
+        </svg>
+        <p class="logo-text">raisah</p>
+      </header>
+
+      <main class="win-window" aria-label="main window">
+        <div class="win-titlebar">
+          <div class="win-dots" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="win-url">
+            <span class="win-url-inner">www.rai.com/gallery</span>
+          </div>
+        </div>
+        <nav class="win-tabs" aria-label="sections">
+          <a href="index.html">home</a>
+          <a href="prices.html">prices</a>
+          <a class="is-active" href="gallery.html">gallery</a>
+          <a href="socials.html">socials</a>
+        </nav>
+        <div class="win-body">
+          <aside class="win-sidebar">
+            <div class="avatar-wrap">
+              <img src="raisah.png" alt="raisah" width="112" height="112" />
+            </div>
+            <p class="welcome-line">welcome!</p>
+            <p class="check-line">check out...</p>
+            <div class="sidebar-btns">
+              <a class="btn-cute" href="prices.html">prices</a>
+              <a class="btn-cute" href="gallery.html#gallery-start">my gallery</a>
+            </div>
+          </aside>
+          <section class="win-main" id="gallery-start">
+            <nav class="gallery-jump" aria-label="on this page">
+              <a href="#sec-realism">realism</a>
+              ·
+              <a href="#sec-digital">digital art</a>
+              ·
+              <a href="#sec-anime">anime / cartoony</a>
+            </nav>
+            <h1>my gallery</h1>
+            <p class="gallery-lead">these are just some examples of my art!! <em>click</em> a tile if u wanna peep it bigger.</p>
+
+            <div class="gallery-block" id="sec-realism">
+              <h2>realism art examples</h2>
+              <div class="thumb-grid">
+                <a href="#lb-r1"><img src="r1.jpg" alt="untitled" width="400" height="500" /></a>
+                <a href="#lb-r2"><img src="r2.jpg" alt="untitled" width="400" height="500" /></a>
+                <a href="#lb-r3"><img src="r3.jpg" alt="untitled" width="400" height="500" /></a>
+                <a href="#lb-r4"><img src="r4.jpg" alt="untitled" width="400" height="500" /></a>
+              </div>
+            </div>
+
+            <div class="gallery-block" id="sec-digital">
+              <h2>digital art examples</h2>
+              <div class="thumb-grid">
+                <a href="#lb-d1"><img src="d1.jpg" alt="untitled" width="400" height="500" /></a>
+                <a href="#lb-d2"><img src="d2.jpg" alt="untitled" width="400" height="500" /></a>
+                <a href="#lb-d3"><img src="d3.jpg" alt="untitled" width="400" height="500" /></a>
+                <a href="#lb-d4"><img src="d4.jpg" alt="untitled" width="400" height="500" /></a>
+                <a href="#lb-d5"><img src="d5.jpg" alt="untitled" width="400" height="500" /></a>
+                <a href="#lb-d6"><img src="d6.jpg" alt="untitled" width="400" height="500" /></a>
+                <a href="#lb-d7"><img src="d7.jpg" alt="untitled" width="400" height="500" /></a>
+                <a href="#lb-d8"><img src="d8.jpg" alt="untitled" width="400" height="500" /></a>
+                <a href="#lb-d9"><img src="d9.jpg" alt="untitled" width="400" height="500" /></a>
+              </div>
+            </div>
+
+            <div class="gallery-block" id="sec-anime">
+              <h2>anime / cartoony examples</h2>
+              <div class="thumb-grid">
+                <a href="#lb-a1"><img src="a1.jpg" alt="untitled" width="400" height="500" /></a>
+                <a href="#lb-a2"><img src="a2.jpg" alt="untitled" width="400" height="500" /></a>
+                <a href="#lb-a3"><img src="a3.jpg" alt="untitled" width="400" height="500" /></a>
+                <a href="#lb-a4"><img src="a4.jpg" alt="untitled" width="400" height="500" /></a>
+                <a href="#lb-a5"><img src="a5.jpg" alt="untitled" width="400" height="500" /></a>
+              </div>
+            </div>
+
+            <div class="gallery-actions">
+              <a
+                class="btn-form-cute"
+                href="https://forms.gle/SKjWyURbPEqGqKNG7"
+                target="_blank"
+                rel="noopener noreferrer"
+                >comm me!</a
+              >
+            </div>
+
+            <div id="lb-r1" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="r1.jpg" alt="untitled" width="800" height="1000" /></div></div>
+            <div id="lb-r2" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="r2.jpg" alt="untitled" width="800" height="1000" /></div></div>
+            <div id="lb-r3" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="r3.jpg" alt="untitled" width="800" height="1000" /></div></div>
+            <div id="lb-r4" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="r4.jpg" alt="untitled" width="800" height="1000" /></div></div>
+            <div id="lb-d1" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="d1.jpg" alt="untitled" width="800" height="1000" /></div></div>
+            <div id="lb-d2" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="d2.jpg" alt="untitled" width="800" height="1000" /></div></div>
+            <div id="lb-d3" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="d3.jpg" alt="untitled" width="800" height="1000" /></div></div>
+            <div id="lb-d4" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="d4.jpg" alt="untitled" width="800" height="1000" /></div></div>
+            <div id="lb-d5" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="d5.jpg" alt="untitled" width="800" height="1000" /></div></div>
+            <div id="lb-d6" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="d6.jpg" alt="untitled" width="800" height="1000" /></div></div>
+            <div id="lb-d7" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="d7.jpg" alt="untitled" width="800" height="1000" /></div></div>
+            <div id="lb-d8" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="d8.jpg" alt="untitled" width="800" height="1000" /></div></div>
+            <div id="lb-d9" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="d9.jpg" alt="untitled" width="800" height="1000" /></div></div>
+            <div id="lb-a1" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="a1.jpg" alt="untitled" width="800" height="1000" /></div></div>
+            <div id="lb-a2" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="a2.jpg" alt="untitled" width="800" height="1000" /></div></div>
+            <div id="lb-a3" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="a3.jpg" alt="untitled" width="800" height="1000" /></div></div>
+            <div id="lb-a4" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="a4.jpg" alt="untitled" width="800" height="1000" /></div></div>
+            <div id="lb-a5" class="lightbox"><div class="lightbox-inner"><a class="lightbox-close" href="#gallery-start">close ✕</a><img src="a5.jpg" alt="untitled" width="800" height="1000" /></div></div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
